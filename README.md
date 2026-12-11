@@ -1,5 +1,5 @@
 # Text-to-SQL-Manual-AI-Assist
-Mini natural-language interface for PostgreSQL. Additional query by LLM when a prompt is vague (like *"last month's best customer"*), it asks a quick follow-up question instead of guessing and running the wrong SQL.
+Mini natural-language interface for PostgreSQL. Additional query by LLM when a prompt is vague asks (such as *"last month's best customer"*), it asks a quick follow-up question instead of guessing and running the wrong SQ Query.
 
 <p>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
