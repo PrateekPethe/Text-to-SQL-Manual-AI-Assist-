@@ -1,11 +1,12 @@
 # Text-to-SQL-Manual-AI-Assist
 Mini natural-language interface for PostgreSQL. Additional query by LLM when a prompt is vague (like *"last month's best customer"*), it asks a quick follow-up question instead of guessing and running the wrong SQL.
 
-[[https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white)]
-[[https://img.shields.io/badge/PostgreSQL-DB-4169E1?style=flat&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-DB-4169E1?style=flat&logo=postgresql&logoColor=white)]
-[[https://img.shields.io/badge/Pydantic-v2-E92063?style=flat&logo=pydantic&logoColor=white](https://img.shields.io/badge/Pydantic-v2-E92063?style=flat&logo=pydantic&logoColor=white)]
-[[https://img.shields.io/badge/LLM_API-Gemini_OpenAI_Groq-4285F4?style=flat](https://img.shields.io/badge/LLM_API-Gemini_OpenAI_Groq-4285F4?style=flat)]
-
+<p>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PostgreSQL-DB-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Pydantic-v2-E92063?style=flat&logo=pydantic&logoColor=white" alt="Pydantic" />
+  <img src="https://img.shields.io/badge/LLM_API-Gemini_OpenAI_Groq-4285F4?style=flat" alt="LLM API" />
+</p>
 ## Stack
 
 Python, PostgreSQL (using `psycopg`), Pydantic, and a free-tier LLM API (Gemini for now).
