@@ -1,11 +1,13 @@
 # Text-to-SQL-Manual-AI-Assist
 Mini natural-language interface for PostgreSQL. Additional query by LLM when a prompt is vague (like *"last month's best customer"*), it asks a quick follow-up question instead of guessing and running the wrong SQL.
-
-[./architecture.svg]
+[https://img.shields.io/badge/Python-3.10+-3776AB?style=flat&logo=python&logoColor=white]
+[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white]
+[https://img.shields.io/badge/Pydantic-v2-E92063?style=flat&logo=pydantic&logoColor=white]
+[https://img.shields.io/badge/LLM%20API-Gemini%20%7C%20OpenAI%20%7C%20Groq-4285F4?style=flat]
 
 ## Stack
 
-Python, PostgreSQL (`psycopg`), Pydantic, and a free-tier LLM API (Gemini, OpenAI, or Groq).
+Python, PostgreSQL (using `psycopg`), Pydantic, and a free-tier LLM API (Gemini for now).
 
 ## Setup
 
@@ -15,13 +17,13 @@ createdb text_to_sql_demo
 psql -d text_to_sql_demo -f schema.sql
 ```
 
-Add a `.env` file with `DATABASE_URL` and `LLM_API_KEY`, then run:
+Add a `.env` file with `DATABASE_URL` and `YOUR_LLM_API_KEY`, then run:
 
 ```bash
 python cli.py
 ```
 
-## Files
+## For now files are:
 
 - `schema.sql` — sample tables and seed data
 - `db.py` — schema loader + read-only Postgres runner
