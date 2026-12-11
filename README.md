@@ -45,6 +45,8 @@ Compares direct Text-to-SQL against the clarification flow on a mix of clear and
 | Without clarification | — |
 | With clarification | — |
 
+PS: Will be keeping a separate notepad to keep the score of changes, documentation and upgradation done to the model,included in the model
+
 ## Plan
 
 - [ ] Write `schema.sql` with realistic edge cases (dates, order statuses, revenue columns)
